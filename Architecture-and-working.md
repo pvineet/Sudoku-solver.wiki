@@ -8,8 +8,14 @@ Initialization will involve loading the Puzzle into the cells. The empty cells w
 ## Communication
 Depending on the instruction the cells can communicate with other cells in a row/column/sub-block.
 
-## Steps
+## Steps/Instruction to cells
+* Load initial values
 * Collect known values in a row/column/sub-block
 * Provide the collected data from the previous step to the empty cells
 * Empty cells eliminate numbers from their array of possible values
 * If number of possible values == 1; change state and assign the value
+
+## State Machine/Controller
+The function of the state machine will be
+* Keep track of solved or unsolved rows/columns/sub-blocks
+* 
