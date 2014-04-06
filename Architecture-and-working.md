@@ -1,5 +1,6 @@
 # Architecture
 The hardware will have a SIMD(single instruction multiple data) architecture, which means a small basic unit will be repeated to the complete architecture. There will be a state machine will provide instructions to the cells.
+Will there be a watchdog timer?(exit condition for unsolvable puzzles)
 
 # Working
 ## Initialization
@@ -18,4 +19,9 @@ Depending on the instruction the cells can communicate with other cells in a row
 ## State Machine/Controller
 The function of the state machine will be
 * Keep track of solved or unsolved rows/columns/sub-blocks
-* 
+
+### Steps
+1. Solve row; Track solved/unsolved rows
+2. Solve columns; Track solved/unsolved columns
+3. Solve Sub-blocks Track solved/unsolved sub-blocks
+
