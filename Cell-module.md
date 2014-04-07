@@ -14,3 +14,9 @@ The cell module to be implemented in verilog
 1. is_solved
 2. way to provide solved value of the cell
 3. Handshake signals
+
+## Registers
+1. x location (Should this be hardcoded)
+2. y location
+3. cell value (0 if unsolved)
+
