@@ -4,5 +4,11 @@ The cell module to be implemented in verilog
 ## Inputs
 1. clk
 2. rst
+3. way to read in initial values
+4. way to read in possible values from controller[for unsolved blocks]
+5. Op code/instruction
+
 
 ## Outputs
+1. is_solved
+2. way to provide solved value of the cell
