@@ -7,8 +7,10 @@ The cell module to be implemented in verilog
 3. way to read in initial values
 4. way to read in possible values from controller[for unsolved blocks]
 5. Op code/instruction
+6. hanshake signals for op code
 
 
 ## Outputs
 1. is_solved
 2. way to provide solved value of the cell
+3. Handshake signals
