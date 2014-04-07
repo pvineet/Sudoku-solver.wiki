@@ -16,7 +16,7 @@ The cell module to be implemented in verilog
 3. Handshake signals
 
 ## Registers
-1. x location (Should this be hardcoded)
-2. y location
+1. x location (Should this be hard-coded)
+2. y location (Should this be hard-coded)
 3. cell value (0 if unsolved)
 
