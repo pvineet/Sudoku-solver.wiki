@@ -8,6 +8,8 @@ Will there be a watchdog timer?(exit condition for unsolvable puzzles)
 3. Mux from controller to cells
 4. Mux from cells to controller
 
+we could have a mux connected to each cell which takes care of routing the data in row/col/sub-blk evaluate stage
+
 # Working
 ## Initialization
 Initialization will involve loading the Puzzle into the cells. The empty cells will be initialized with value 0.
